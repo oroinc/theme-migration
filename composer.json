@@ -4,7 +4,7 @@
     "type": "symfony-bundle",
     "keywords": ["Oro", "Theme"],
     "homepage": "https://github.com/oroinc/theme",
-    "license": "Commercial",
+    "license": "MIT",
     "authors": [
         {
             "name": "Oro, Inc",
