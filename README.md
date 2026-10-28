@@ -64,3 +64,7 @@ oro:assets:install (--symlink)
   - Locate and process additional YAML files (e.g., `assets.yml`, `theme.yml`, `jsmodules.yml`), parsing them for further references.
   - Search for and copy CSS files, parsing them similarly.
   - Repeat the extraction process for the parent of the default theme, if one exists.
+
+## License
+
+[MIT](LICENSE) Copyright (c) 2026 Oro Inc.
